@@ -1,7 +1,6 @@
 name: Joes Test
 
-on:
-  workflow_dispatch:
+on: [push]
 
 env:
   VIT_DOTNET_VERSION: '10.0.102'
